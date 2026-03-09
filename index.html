@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Issue Tracker Login</title>
+
+<!-- Tailwind and DaisyUI Link -->
+ <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+ <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+ <!-- Font Awesome Link -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+  integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+  crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+
+
+<body class="bg-gray-100 flex justify-center items-center min-h-screen">
+
+    <section class="card bg-white shadow-xl w-[520px]">
+
+        <div class="card-body">
+
+            <div>
+                <div class="flex justify-center mb-3">
+                    <img src="assets/github-logo.png" class="w-20">
+                </div>
+                <div>
+                    <h2 class="text-center text-2xl font-bold">GitHub Issues Tracker</h2>
+                    <p class="text-center text-gray-500">Sign in to manage your issues</p>
+    
+                </div>
+            </div>
+
+
+            <!-- Username Input -->
+
+            <p class="font-semibold">Username</p>
+            <input id="username" type="text"placeholder="Enter username" class="input input-bordered rounded-md w-full"/>
+            <!-- <p class="text-xs text-purple-600">Default: admin</p> -->
+
+
+            <!-- Password Input -->
+
+            <p class="font-semibold">Password</p>
+            <input id="password" type="password" placeholder="Enter password" class="input input-bordered rounded-md w-full"/>
+            <!-- <p class="text-xs text-purple-600">Default: admin123</p> -->
+
+
+            <!-- Login Button -->
+
+            <button id="login-btn"class="btn btn-primary mt-4">Sign In</button>
+
+            <div class="flex justify-center items-baseline text-center gap-2">
+
+                <hr class="w-60 text-gray-400"><span class="font-bold">OR</span><hr class="w-60 text-gray-400">
+            </div>
+
+        </div>
+        <div class="bg-gray-100 p-5 rounded-md text-center w-auto m-6">
+
+            <p class="text-gray-500 mb-2"> Demo Credentials: </p>
+            <p> <span class="font-semibold">Username:</span> admin </p>
+            <p> <span class="font-semibold">password:</span> admin123 </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Login JS -->
+     <script src="login.js"></script>
+
+</body>
+</html>
